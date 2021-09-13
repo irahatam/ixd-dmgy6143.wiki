@@ -1,1 +1,1 @@
-Welcome to the ixd-dmgy6143 wiki!
+Interaction Design Studio
