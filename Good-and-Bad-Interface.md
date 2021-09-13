@@ -16,5 +16,5 @@ I personally think that Slack has always had the cleanest UI compared to other m
 I read about this in a Medium blog once, and I think it's funny how anyone thinks that this is a good idea. This is confusing because there is an overload of information in one place, which can lead to stress, anger, and the inability to make a decision. If someone is trying to find parking and encounters this sign, they will stop and take their time to read and understand the signs, trying to figure out whether they can park there or not. This will take a lot of time, and will most likely create traffic, which can snowball into a lot of things.
 
 ### Application UI
-![](https://corsairmediaservices.com/images/blog/bad-interface.jpg) 
+![](https://corsairmediaservices.com/images/blog/bad-interface.jpg)
 Similar to the previous example, this app UI has too many things on the screen. There is not really a clear hierarchy of the content, everything looks super similar to each other and can cause confusion when trying to complete a task.
